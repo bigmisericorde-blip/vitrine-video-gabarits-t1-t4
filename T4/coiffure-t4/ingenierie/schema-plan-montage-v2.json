@@ -1,0 +1,570 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Plan de montage T4 v2",
+  "type": "object",
+  "required": [
+    "schema",
+    "template_id",
+    "fps",
+    "timebase_reference_frames",
+    "scenes",
+    "textes",
+    "effets"
+  ],
+  "properties": {
+    "schema": {
+      "const": "vv.beaute.t4.plan/2"
+    },
+    "template_id": {
+      "const": "BEAUTE-T4"
+    },
+    "fps": {
+      "const": 30
+    },
+    "timebase_reference_frames": {
+      "const": 900
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "reference_debut",
+          "reference_longueur"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ]
+          },
+          "reference_debut": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "reference_longueur": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "textes": {
+      "type": "object",
+      "required": [
+        "ouverture",
+        "public",
+        "prestation",
+        "detail",
+        "signature"
+      ]
+    },
+    "effets": {
+      "type": "object",
+      "required": [
+        "ouverture_volets",
+        "bandes",
+        "lumiere_1",
+        "transition_bandes",
+        "zoom_doux",
+        "voile",
+        "diagonale",
+        "lumiere_2",
+        "zoom_detail",
+        "diptyque",
+        "volet_fin",
+        "assombrissement_fin"
+      ],
+      "properties": {
+        "ouverture_volets": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "bandes": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "lumiere_1": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "transition_bandes": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "zoom_doux": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "voile": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "diagonale": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "lumiere_2": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "zoom_detail": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "diptyque": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "volet_fin": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        },
+        "assombrissement_fin": {
+          "type": "object",
+          "required": [
+            "debut",
+            "fin"
+          ],
+          "properties": {
+            "debut": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            },
+            "fin": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 900
+            },
+            "intensite": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "amplitude": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "facteur": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1.3
+            },
+            "memoire_fin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 899
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "description": "Le worker impose en plus les liaisons exactes, la continuité et les relations temporelles ; ce schéma ne les remplace pas."
+}

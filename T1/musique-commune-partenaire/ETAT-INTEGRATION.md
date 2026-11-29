@@ -1,0 +1,3 @@
+# Lot musical commun — état provisoire
+
+Copies des quatre adaptations 30 s du dépôt partenaire, commit 9d761f4f1f1f3ce1b0a3e9b66c76a5adab92a68b. Le catalogue d'origine du gabarit est conservé. Attention : ces fichiers ne sont pas encore branchés sur le moteur de ce gabarit et ne constituent pas une rotation commune fonctionnelle. La rotation inter-gabarits et les tests après ZIP restent à réaliser. Les quatre pistes portent le même profil afrobeat_amapiano : leur diversité ne prouve pas quatre styles différents. Voir source_manifest.json et reference-T1-pack.json pour les sources et conditions.

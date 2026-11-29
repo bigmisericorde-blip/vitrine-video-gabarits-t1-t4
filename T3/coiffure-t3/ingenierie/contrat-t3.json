@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.0.0",
+  "template_id": "COIFFURE-T3",
+  "statut": "revision_navigateur",
+  "portee": "Gabarit navigateur local, adapté à partir de la logique T4. Ce contrat ne remplace pas et ne prétend pas implémenter le schéma ni le moteur Android du JSON restaurant de l’ami.",
+  "implementation": {
+    "config": "../config.json#/contrat",
+    "questions": "../formulaire/questions.json",
+    "capture_scenes": "../config.json#/contrat/prises",
+    "montage": "../plan-t3-candidat.json",
+    "moteur": "../render.worker.mjs",
+    "audio": "../audio-mix-candidat.mjs",
+    "plan_calcul": "../plan-durees-candidat.mjs",
+    "guide_ecrans": "../capture/guide.json"
+  },
+  "capture": {
+    "nombre_scenes": 4,
+    "nombre_etats_stables": 12,
+    "ordre": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "minimum_s": 2,
+    "maximum_individuel_s": [
+      8,
+      10,
+      10,
+      8
+    ],
+    "maximum_total_images": 899,
+    "arret": "manuel ou arrêt de sécurité avec refus si la limite est atteinte",
+    "import": "les prises plus longues sont refusées et non raccourcies automatiquement"
+  },
+  "sortie": {
+    "largeur_px": 720,
+    "hauteur_px": 1280,
+    "fps": 30,
+    "images_max": 899,
+    "duree_max_s": 30,
+    "audio": "facultatif",
+    "nb_scenes": 4
+  },
+  "texte": {
+    "reponses": "les six champs renseignés peuvent être affichés selon le plan JSON ; consentement explicite pour le numéro",
+    "sous_titres": "saisie horodatée facultative ; elle doit refléter les paroles réelles ; transcription automatique non intégrée",
+    "erreurs_techniques": "affichées dans l’interface uniquement, non incrustées dans le film"
+  },
+  "audio": {
+    "son_prises": "sélection facultative ; image et son de même scène à 1x ; protection des frontières avec refus des chevauchements ou fin hors film",
+    "voix_separee": "facultative ; refus si elle dépasse le film",
+    "reconnaissance_de_fin_de_phrase": false,
+    "garantie_fin_phrase": false,
+    "transcription_automatique": false
+  },
+  "limites": [
+    "Tests physiques non effectués.",
+    "La détection du niveau ne reconnaît pas la fin du sens d’une phrase.",
+    "Une transcription saisie manuellement peut être différente de la voix.",
+    "Reprise locale optionnelle testée sur Chromium simulé ; elle ne couvre ni la prise en cours, ni la voix séparée, ni les sous-titres, ni les choix son. Appareils physiques et intégration au moteur de l’ami non prouvés.",
+    "Le MP4 final est vérifié après encodage : un dépassement de 30 secondes ou une piste son manquante est refusé, sans coupe.",
+    "Un appareil dont le navigateur ne prépare pas le son à 48 kHz est refusé pour éviter une désynchronisation."
+  ]
+}

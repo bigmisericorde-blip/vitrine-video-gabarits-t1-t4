@@ -1,0 +1,3 @@
+# Musique commune — intégration Web
+
+Le gabarit utilise le cycle commun des quatre pistes Pixabay du dépôt partenaire. Les anciens catalogues et médias sont conservés. L’état JSON est enregistré après un rendu réussi ; les montages silencieux ne modifient pas la rotation. Le stockage et le verrou sont communs uniquement aux gabarits servis sous **une même origine** dans un même profil de navigateur. Pas de synchronisation entre appareils, origines ou application native inexistante. `test-rotation.mjs` teste le contrat. Les quatre pistes sont distinctes mais de même profil Afrobeat/Amapiano : ce ne sont pas quatre styles vérifiés.

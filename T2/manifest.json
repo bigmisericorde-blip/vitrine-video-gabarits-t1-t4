@@ -1,0 +1,690 @@
+{
+  "schema": "vv.coiffure.integration-bundle/1",
+  "template_id": "COIFFURE-T2",
+  "version": "2.0.3-rc.1",
+  "status": "release_candidate",
+  "execution_profile": "browser-webcodecs",
+  "audio_profile": "coiffure-en-etapes",
+  "music_catalogue_version": "1.0.0",
+  "approved_visual_reference_sha256": "42a9810b07729052ee5c82fe852b7f2e8e213d7e1b4d08f7a707584c2051d318",
+  "source_tree_sha256": "d363533ad22d147e28b4a2099153561c10fa7aa24abda45cab82a9434267b698",
+  "submitted_commit": null,
+  "source_directory_proposal": "gabarits/coiffure-t2/",
+  "ota_deployed": false,
+  "added_voice_off": false,
+  "optional_voice_off": true,
+  "third_party_demo_footage_included": true,
+  "mode_demo": "mires graphiques pour le test, référence onglerie séparée",
+  "local_only_limits": [
+    "Pas de preuve de CI distante ou de recette sur appareil physique.",
+    "Référence onglerie fictive : droits de tiers à vérifier pour tout autre usage."
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "bytes": 3839,
+      "sha256": "1242cf064cfd0fa177d138f9a8a51065f2a118637801571554e7ed5b8ee29ad0",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "INTEGRATION.md",
+      "bytes": 10074,
+      "sha256": "ed3c3fcd79f632eeacdbeb395bba8a97dc1c12289eb3e51cde528f9232e752a9",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4048,
+      "sha256": "89f0cd8191c71ed9d7fb74e8f285dc2a72bd7e7191a7180133f7e0a155dd84db",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/IBMPlexMono-Medium.ttf",
+      "bytes": 136704,
+      "sha256": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755",
+      "role": "police_locale"
+    },
+    {
+      "path": "assets/Manrope.ttf",
+      "bytes": 164700,
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "role": "police_locale"
+    },
+    {
+      "path": "assets/Montserrat-Variable.ttf",
+      "bytes": 744936,
+      "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+      "role": "police_locale"
+    },
+    {
+      "path": "assets/OFL-Montserrat.txt",
+      "bytes": 4400,
+      "sha256": "861d64229728cd65a98d119612c12769582574d1a092f0b63c8b0fd474e7065f",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/OFL-Plex.txt",
+      "bytes": 4362,
+      "sha256": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/OFL-PlusJakartaSans.txt",
+      "bytes": 4401,
+      "sha256": "f9a8e776b4b048227f2f046b8716083eb04b1539d9ad1d4b87e81c1df28f86e3",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/OFL.txt",
+      "bytes": 4386,
+      "sha256": "d6a309fcfb963d329a93baf9df66fa5f3c23a4be2b5f67edf24d6cafecde12ac",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/PlusJakartaSans-Variable.ttf",
+      "bytes": 176288,
+      "sha256": "89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8",
+      "role": "police_locale"
+    },
+    {
+      "path": "assets/capture.mjs",
+      "bytes": 27241,
+      "sha256": "7ba6767a566ea600d60331891d3664ec09644b273395b91234114c2a3434900b",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/cassures.mjs",
+      "bytes": 2890,
+      "sha256": "b49c59a66abd656af75ecc3230accea6000fc2407f4e9cab7af01edcff8e2634",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/ecrans-production.mjs",
+      "bytes": 3399,
+      "sha256": "ab6b585e0172cc5bc4c53a75e73bba60367b9a6f6761e7a9972ae4571c142960",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/engine/contract.mjs",
+      "bytes": 6458,
+      "sha256": "d4963a54ec028c2033cba252c5f1f0e472c69e5850bcff77e7e9f29f73aeb90a",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/engine/fiche.mjs",
+      "bytes": 3280,
+      "sha256": "ec082e0aeb018adb398eb4d92a1171944ad071b661b35cc74e18b8c120b09be3",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/engine/metiers.js",
+      "bytes": 7390,
+      "sha256": "c4b735e977559c9c2cbdd45d417fc95960cf0a78a236a268013cbbeff58be16e",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/engine/music.mjs",
+      "bytes": 2485,
+      "sha256": "0f3c23f79c21664b328a0dbb305b0f322fd0e8ec838a30041f1fcc579eb6eca0",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/engine/resources.mjs",
+      "bytes": 5377,
+      "sha256": "d831720c9fab8d8e5a625d2b99b490de30fbf55911c419be391bc1ee1dba62e1",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/engine/rotation.mjs",
+      "bytes": 3329,
+      "sha256": "7dfdb895eb90f526a96afd95112c051e0a3279693fd3f7eb5b213e09158780cc",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/fiche-production.mjs",
+      "bytes": 4588,
+      "sha256": "36a69886bd8aa1bb14280b9b97049ba88cae270ce65b4ea531b25cc80ccde97d",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/media.mjs",
+      "bytes": 1881,
+      "sha256": "9873dce047f519a814a298233e7ca3eb101595583b1deec36f68505a8f5b2d93",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/montage-onglerie.mjs",
+      "bytes": 1105,
+      "sha256": "665538bc2a102f7fe94177188e18af37cef489672feb731a0799e9807e055466",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/motion-onglerie.mjs",
+      "bytes": 6152,
+      "sha256": "98301f68c96f8adb6287095de3a98e39408db1023bfd7e6ed5769e02cf57112c",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/motion.mjs",
+      "bytes": 5538,
+      "sha256": "957d5cf874d479ae97fc43db1995cf441d46c9f07c2faa66fbc9c55badb1ec46",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/render.worker.mjs",
+      "bytes": 8008,
+      "sha256": "739f976d396e4ca731a67389c384350fb5753583db03963c8377626aec575fa9",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/result.css",
+      "bytes": 2503,
+      "sha256": "cc1d78cb27c2620e49d14db1126b2c69600332af244570817cd1e31db9d97390",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/simulation-t2.css",
+      "bytes": 18598,
+      "sha256": "bd3ea42b2b339a7d44219f8d7a0f2a0cb5237750244e8676cc564b43f5fa4c53",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/texte/DancingScript-Variable.ttf",
+      "bytes": 133636,
+      "sha256": "21808625578fe8d8cd10cb684be546dca077b27cd03a53a2f1ec11dc743c924c",
+      "role": "police_locale"
+    },
+    {
+      "path": "assets/texte/OFL-DancingScript.txt",
+      "bytes": 4443,
+      "sha256": "6f090277c00af96651ce6dbcc38ff1591047a3bffef486e80b6a32e8276a8201",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/texte/lettrage.mjs",
+      "bytes": 6426,
+      "sha256": "7a81133b2469d325cda2d5c4a6bda8f4934e3c718e85db8b27fe743792c9cc45",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/texte/modele-visuel.mjs",
+      "bytes": 7651,
+      "sha256": "ba51374d82a70c081976537221ddfa296553861f2c61928768370f0950f18e32",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/texte/police.json",
+      "bytes": 14624,
+      "sha256": "5f3c1af601e7fafc4813d9fdb07c4544a4ddbb92122eacad4e17debc47f38591",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/SOURCES.md",
+      "bytes": 1484,
+      "sha256": "f67b3c4d7f926c198959bc3fcc4c057bb846e8782d656a8d1a4ae237eb6c5a0b",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/aac-encoder-LICENSE.txt",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/aac-source/README.md",
+      "bytes": 6049,
+      "sha256": "ad66085437b88d0a007131b4c8f234f34c770d2c0d1cf86ce9e15b4ff4c84860",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/aac-source/src/bridge.c",
+      "bytes": 6782,
+      "sha256": "fcc0fddf1cb32c384d7807f18902c8d5f2dd5fd2708fa212c27e7688edab23ed",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/aac-source/src/encode.worker.ts",
+      "bytes": 6604,
+      "sha256": "5e2f221d5e834268acb081ef04f6c837a0a0efb82c42b12f50d49ddefd7388ca",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/aac-source/src/encoder.ts",
+      "bytes": 9687,
+      "sha256": "32985bec63b4e8d167304ccb998883e52b76aff5905f81aa9424a1c71b9a8df2",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/aac-source/src/index.ts",
+      "bytes": 887,
+      "sha256": "a0140f93323584086336f4d1e669303a3c0b480b34d6d9a5025ea73c5b869d3a",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/aac-source/src/shared.ts",
+      "bytes": 986,
+      "sha256": "fa9448aab5ee222c8fe575f8a0eed6a482ce3f9d1b9f61aa48b118b6cf12d924",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/ffmpeg-LGPL-2.1.txt",
+      "bytes": 26517,
+      "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/ffmpeg-LICENSE.md",
+      "bytes": 4352,
+      "sha256": "e6dc72d5665a1ebd6dcc841de59278dad4ca77ecc47b03f1064a55c3e9ea8bb8",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/mediabunny-1.66.1.min.mjs",
+      "bytes": 757803,
+      "sha256": "19062c195ea4d32bc4eefd3a7254ae0e8a901bc0607ac3a0174013e165980498",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/mediabunny-LICENSE.txt",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/vendor/mediabunny-aac-encoder.min.mjs",
+      "bytes": 1132628,
+      "sha256": "1116de7248581abebd5ab59bb6efbbd54942a9a5181c2dc79e25d7fba192b769",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "assets/web.css",
+      "bytes": 9359,
+      "sha256": "a6fde8f3226f6919e01c8acffad4274ccc6c41cf14c82cdbb53113cda92ce746",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "audio/music/CREDITS.md",
+      "bytes": 2200,
+      "sha256": "ef00fbc76ff60e43df8dc50e399d5bc283d6b826e6de637622f43a008dc1aaeb",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "audio/music/catalogue.json",
+      "bytes": 4371,
+      "sha256": "d91580bfcd2ea7d3761d6670f4d12900685f38fcff0d88b7532e3dc2a9fe9d2d",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "audio/music/fonds/A.m4a",
+      "bytes": 740407,
+      "sha256": "e6c9f21e2d9dd3b66156197eb491f6a3767e7597f0f49abc38e3662827865c0e",
+      "role": "fond_musical_cc_by_4"
+    },
+    {
+      "path": "audio/music/fonds/B.m4a",
+      "bytes": 776766,
+      "sha256": "6a05fe7670a0f8c32c3aa07e6ea00a13198a1bdeffbfbdbbfc8925a3d6b09fe9",
+      "role": "fond_musical_cc_by_4"
+    },
+    {
+      "path": "audio/music/fonds/C.m4a",
+      "bytes": 749864,
+      "sha256": "592680399f40d785ea70649838612ea4343b6cd24c1dc14ed2051d943a9a7f25",
+      "role": "fond_musical_cc_by_4"
+    },
+    {
+      "path": "audio/music/fonds/D.m4a",
+      "bytes": 751198,
+      "sha256": "92b80ae9456c2d7793abbdf383e584166c9ebaf207c8830fc45c752e617bcdac",
+      "role": "fond_musical_cc_by_4"
+    },
+    {
+      "path": "capture/guide.json",
+      "bytes": 6494,
+      "sha256": "4633672a539d2ce17269542bf722a97a5add7eeeb9d7aadbb8dbc5dc4e16be2a",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "config/template.json",
+      "bytes": 1926,
+      "sha256": "1d450e0b39becba66189b0c34640dc0948f49e17d40bb304d6be6b23d8d038d3",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "conformance/12-ecrans/01.webp",
+      "bytes": 23866,
+      "sha256": "eb9bed474f4c45d2058c19e8b153dda92927d32730323a6d0a642b30e08856cf",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/02.webp",
+      "bytes": 13888,
+      "sha256": "bd6040009ba7ecebc14220ac541106e03756a4c7ea0c4600a14538675f13d58d",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/03.webp",
+      "bytes": 19554,
+      "sha256": "f315f0682bff1d7f9af0be84ac44d0b6379eccb94c2ab7c717c0d7bb06b0367f",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/04.webp",
+      "bytes": 21574,
+      "sha256": "ee13d7e38fce681cda278d330b444b6c27b96f4ab006b493b0560e03f8c4a879",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/05.webp",
+      "bytes": 15074,
+      "sha256": "3135f1f3512ffb899d8a8b54c50c454a929f1015d16705063f0fa82690cb8b10",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/06.webp",
+      "bytes": 20720,
+      "sha256": "680be19d395199eb59e98d2853f649a553ab52fec9ad0876d2ae60cdeb82a669",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/07.webp",
+      "bytes": 22248,
+      "sha256": "beaf374cf0b3afe38c270737605fc520317a5cca423dcbbd4c02547cd8990dd0",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/08.webp",
+      "bytes": 18358,
+      "sha256": "a4a36a020a78919082bbfedf8a9b3c1f76a507740edfb8f30df41eff902d368c",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/09.webp",
+      "bytes": 23750,
+      "sha256": "c45d5f7eb9c0c52a8a7f38ed94ddfbe769fb9fb8ef764d2ca4a1d616bc8593c4",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/10.webp",
+      "bytes": 24462,
+      "sha256": "a7ca70c1e878d2b7a60bafd6251d4584b70f0b4449e3838666c26f9fb82e8101",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/11.webp",
+      "bytes": 15056,
+      "sha256": "534f50338108cebf78d722b36da413fd4ec66f8a7e5141cc7bfe49328f3ab3fb",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/12-ecrans/12.webp",
+      "bytes": 22016,
+      "sha256": "6a71ef1a819229ae6610672f408477f6a6cada1a25412d3d7209722239616f87",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/Comparaison-onglerie.json",
+      "bytes": 1930,
+      "sha256": "eac4147518fd9244101085b3b043ab6cd863f313fbe78bea8a4f50a2148c73b2",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/Recette-integrale.json",
+      "bytes": 3407,
+      "sha256": "dcf1f1d9ac39301a0de001057ae30e255b47b09fea5959b3de58aa06c3329e90",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/Recette-profils.json",
+      "bytes": 2020,
+      "sha256": "c6dc9350306bc57b101f0cc9a479fd526337ef3833ec87e69545919df0e506d2",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/Recette-six-questions.json",
+      "bytes": 3162,
+      "sha256": "ba341c8de6d2dea6f5879e58a27b19764db2e79a081d63c7c4f38d48684d2eec",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/Retest-sources-audio.json",
+      "bytes": 1722,
+      "sha256": "64d369b7d2c266615001473ebc59cdc8f8e83498aae35ec67d2fb0d79343c0c8",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/Tests-contrats-rotation.json",
+      "bytes": 396,
+      "sha256": "9ce1d8ff0b6645578823a2d5e3b39d055acb6106689545d6b06367b4034f0eaa",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/Tests-schemas.json",
+      "bytes": 65,
+      "sha256": "6296584757b77b22253642352b55b3aa372cbe1691aa9c0926f6a44cbb521a56",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "conformance/Validation-utilisateur.json",
+      "bytes": 438,
+      "sha256": "d6bb855f0aca002f7a2d15094711ea3fdce171b494d8e0c13babe2b9c2b896fa",
+      "role": "preuve_locale"
+    },
+    {
+      "path": "docs/12-ecrans.md",
+      "bytes": 2403,
+      "sha256": "f4e6da0035e1ddfa41ea970f46106a8abc7eaa7f29fb8a094623ea15284deeb7",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "ecrans.html",
+      "bytes": 2553,
+      "sha256": "08b590a8cc24999d925d306f3f5851206040ce2eba36de551c39a7535aa7f8fd",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "fixtures/contracts/erreur-exemple.json",
+      "bytes": 260,
+      "sha256": "c79da3619676492f91038f9c741dc89d0642ebcb65d40371775ec671bb1c8e52",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "fixtures/contracts/job-3-prises.json",
+      "bytes": 737,
+      "sha256": "fa9bb39ae73f9afd3c287e65029cc0649f42e43931d1a8dc389974f708ab1f9a",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "fixtures/contracts/job-4-prises.json",
+      "bytes": 734,
+      "sha256": "51c85d04662d6b03da9161fc913056836b62345ca44048a18314af52e92da7c7",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "fixtures/contracts/resultat-exemple.json",
+      "bytes": 714,
+      "sha256": "e1662c66ed6e70312e98aed55f753aef068e992d468b8f6e9b2510f4da9163fb",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "fixtures/media/S1.mp4",
+      "bytes": 215486,
+      "sha256": "b7b256360de81afc8baf9759a5f26232581c92e31eb2fd7efe386e1ab43c4937",
+      "role": "mire_graphique_sans_audio"
+    },
+    {
+      "path": "fixtures/media/S2.mp4",
+      "bytes": 262285,
+      "sha256": "0515559fe63444bfc6b44da35d0911f30ebe2b0ee0aee5201e4ab81b412a784c",
+      "role": "mire_graphique_sans_audio"
+    },
+    {
+      "path": "fixtures/media/S3.mp4",
+      "bytes": 317115,
+      "sha256": "3c683b8586aeb5e84dc204ddd5fcc23b41d72de022661f41f66d627a46ea161c",
+      "role": "mire_graphique_sans_audio"
+    },
+    {
+      "path": "fixtures/media/S4.mp4",
+      "bytes": 290535,
+      "sha256": "0d6c038fe951405c63e788ce4e7bfe6fc2a4b5753b25e55abb9b73bddbab63f3",
+      "role": "mire_graphique_sans_audio"
+    },
+    {
+      "path": "formulaire/exemples.json",
+      "bytes": 2441,
+      "sha256": "4bf289d2008a9a7661ed46fc46719d0d9392850e9e361f2df9c8c6d15892c183",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "formulaire/habillage-onglerie.json",
+      "bytes": 3425,
+      "sha256": "da425f22db70e8abf116214471757f7f5a8d3e875ffb7967be3c7faa6fe418db",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "formulaire/habillage.json",
+      "bytes": 3392,
+      "sha256": "28ddea776acfd549d6ac91cf2c08a815f4ef7a615f5c9a9b9f57c6c622dcdfa3",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "formulaire/questions.json",
+      "bytes": 6426,
+      "sha256": "ac33d1d302b8f3d4461b2eda52ad8d15a51cbc486e1accb332ba32b267561334",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7559,
+      "sha256": "32a104f1f838ce2d848763070c6deecdbe48603fc28bd3b3075f42cf0e59caae",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "ingenierie/plan.json",
+      "bytes": 4891,
+      "sha256": "a4bcb1974da1bebb095a4e4b8b9edbbb7f3a889bf2adc7ad75a51afbe212054d",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "reference/ecran-1.jpg",
+      "bytes": 44804,
+      "sha256": "760c3d0c9dde03cf82fb365c876dc369a18ea5a85d661d601a4d7537bf73e3b2",
+      "role": "film_exemple_fictif"
+    },
+    {
+      "path": "reference/ecran-2.jpg",
+      "bytes": 63222,
+      "sha256": "6b9c610e6f559635ea9c372354ed02add05bb80bcebd133add4da51839423ddf",
+      "role": "film_exemple_fictif"
+    },
+    {
+      "path": "reference/ecran-3.jpg",
+      "bytes": 60250,
+      "sha256": "3ba55c3040732a1790a82a35453a28f0b1fe7efd244cd867233f36492ac187fb",
+      "role": "film_exemple_fictif"
+    },
+    {
+      "path": "reference/ecran-4.jpg",
+      "bytes": 53932,
+      "sha256": "2b0b32e1959eb30e36ec8c3bbaab3e8b861f765d6aeba2451bda0e6c193611d5",
+      "role": "film_exemple_fictif"
+    },
+    {
+      "path": "reference/onglerie.mp4",
+      "bytes": 19076474,
+      "sha256": "b721e77afd8e72a2b6acc2d6dc96fec6bd68741b852d934abd10122e606ae134",
+      "role": "film_exemple_fictif"
+    },
+    {
+      "path": "schemas/guide.schema.json",
+      "bytes": 2226,
+      "sha256": "726e92e33584dcd746b951f3e5e68a2e0c9d505595c0ecf4023916dc1f74e6d8",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "schemas/questions.schema.json",
+      "bytes": 3335,
+      "sha256": "1d55294554b1e0121a5886fc348d4658a1fe235bd4b785ec63e66db6736d4732",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "schemas/render-error.schema.json",
+      "bytes": 1639,
+      "sha256": "18493a6d3b6bb75ea976d7d75d57fad91e1db336b6a7fd684e8abcc012169f67",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "schemas/render-job.schema.json",
+      "bytes": 6163,
+      "sha256": "816f8d53f94b839713eb50abe8722948d16d9e3eef03f5b688414ad65cb87c86",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "schemas/render-result.schema.json",
+      "bytes": 4558,
+      "sha256": "c1d1d4a43b5e9537c85144384a97a17a8a3eb0bb4ecb4669f5eef7b62ba76656",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "schemas/template.schema.json",
+      "bytes": 3763,
+      "sha256": "a4a25a8a5918c8442a5e11f92de65a0bd5a0b5cbac894b81d68a1029ea4269c7",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "simulation.html",
+      "bytes": 8159,
+      "sha256": "a657872fa56d6ffa48dae6a12f63d69e0f8c0ad563c07b91abfb446362c63ac9",
+      "role": "source_ressource_ou_documentation"
+    },
+    {
+      "path": "tools/mires.py",
+      "bytes": 2501,
+      "sha256": "42a148032c7475b4c1cc15cb3713d05d619cd8505309ef4a65cabfb70602d7f8",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "tools/packager.py",
+      "bytes": 11406,
+      "sha256": "5857d30904e5ccacdfbfb0267677b6e85ffa1bb8dcc20d8900af71edc1c00fbd",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "tools/preview.py",
+      "bytes": 2372,
+      "sha256": "60e72c5dda63fd860d74b9804927070deebabbc9d0e1c87466b222c8ee9c61ef",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "tools/qa-production.py",
+      "bytes": 19702,
+      "sha256": "86c2567efb8164427a3a5aa852d6be84de55fb2f73af67ed969f40b98b71cce8",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "tools/qa-requirements.txt",
+      "bytes": 53,
+      "sha256": "f59be9cebcae2d8e23d66e8c3cec042310128949c6e4fefbb924a7dd23bf81e4",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "tools/recette-profils.py",
+      "bytes": 4821,
+      "sha256": "e0c841e5d36adcb3bf0359ec6afdd5c577089da10eeaf039a8ea7c15e193598b",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "tools/test-production.mjs",
+      "bytes": 5079,
+      "sha256": "b454872ac70e3eca7dd3035ebbd4ff3fbb840359c53a67962d36324a3c834e48",
+      "role": "contrat_ou_outil"
+    },
+    {
+      "path": "tools/verify-contracts.py",
+      "bytes": 2784,
+      "sha256": "bbfda9b68f24ff33bc7cca6c960773f057ebb6ba3d67aede283e0ccf42f76695",
+      "role": "contrat_ou_outil"
+    }
+  ]
+}

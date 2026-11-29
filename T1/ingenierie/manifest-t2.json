@@ -1,0 +1,531 @@
+{
+  "schema": "vv.coiffure.livraison/1.0",
+  "plan_canonique": "ingenierie/plan.json",
+  "artifacts": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "CREDITS.md",
+      "bytes": 5962,
+      "sha256": "b283f9095a0875dcfc646c399db6092005cbae587bd13ef0198a4085eb362701"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12860,
+      "sha256": "b12ce293087e53a660dd50947df334e520fab629b525b4c0fde93e7abb301cc3"
+    },
+    {
+      "path": "assets/IBMPlexMono-Medium.ttf",
+      "bytes": 136704,
+      "sha256": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755"
+    },
+    {
+      "path": "assets/Manrope.ttf",
+      "bytes": 164700,
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    {
+      "path": "assets/Montserrat-Variable.ttf",
+      "bytes": 744936,
+      "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7"
+    },
+    {
+      "path": "assets/OFL-Montserrat.txt",
+      "bytes": 4400,
+      "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+    },
+    {
+      "path": "assets/OFL-Plex.txt",
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "path": "assets/OFL-PlusJakartaSans.txt",
+      "bytes": 4402,
+      "sha256": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99"
+    },
+    {
+      "path": "assets/OFL.txt",
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "assets/PlusJakartaSans-Variable.ttf",
+      "bytes": 176288,
+      "sha256": "89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8"
+    },
+    {
+      "path": "assets/afrobeat-catalogue.js",
+      "bytes": 2458,
+      "sha256": "883d81d898f69b2c72b59e749b5e2350e4193279f9f5a0fab316d64f175be061"
+    },
+    {
+      "path": "assets/atelier.css",
+      "bytes": 6263,
+      "sha256": "fd179b6e17d845e376b9e24619a1ad1c968c9733a6c73614177dadc17c72049a"
+    },
+    {
+      "path": "assets/atelier.js",
+      "bytes": 11132,
+      "sha256": "5497479704821587e2756de5d38b4082794dce7e70e3beb0bceb7c078a29e81b"
+    },
+    {
+      "path": "assets/ecrans.js",
+      "bytes": 3257,
+      "sha256": "ac6051aae35cd973336380d3bbd59ddfecdd503f3e1aa9a73aa8c79844be8d12"
+    },
+    {
+      "path": "assets/fiche-t2.js",
+      "bytes": 6233,
+      "sha256": "39c63d6b5522e1bd441183b74fe9ceb3ecf6dbc42adbb112998c54d9230016a3"
+    },
+    {
+      "path": "assets/film.js",
+      "bytes": 2610,
+      "sha256": "0ef77becbd8af510eee80c8c73e8b1609e5ce46ef22d5ce9d1478d1cb93cbdca"
+    },
+    {
+      "path": "assets/final-t2.css",
+      "bytes": 4866,
+      "sha256": "5d98c3dfff55ed2f74d4d441fa1249badc764ca8b9d3851dd479a87d773ea9a2"
+    },
+    {
+      "path": "assets/fonts-t2/DMSerifDisplay-Regular.ttf",
+      "bytes": 76580,
+      "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616"
+    },
+    {
+      "path": "assets/fonts-t2/OFL-dmserifdisplay.txt",
+      "bytes": 4512,
+      "sha256": "aa49c876a28d8c0b0a3027d6c25b9c607eee8c0fb96165011d42a6ace1408fe1"
+    },
+    {
+      "path": "assets/fonts-t2/OFL-pinyonscript.txt",
+      "bytes": 4384,
+      "sha256": "5b6456d2e1a11e06ba40ed52863a9de58eef6221c78005abba4182bb4810fc73"
+    },
+    {
+      "path": "assets/fonts-t2/PinyonScript-Regular.ttf",
+      "bytes": 151412,
+      "sha256": "4aab130a6ed27f8b8117738c84a5602edf9300cdcc0651a9a65bf96f451ac29a"
+    },
+    {
+      "path": "assets/reservation.js",
+      "bytes": 1409,
+      "sha256": "1346794bd250485b9a4139ab33afe6c41535cf5f268675c093458c5161980612"
+    },
+    {
+      "path": "assets/simulation-t2.css",
+      "bytes": 18045,
+      "sha256": "4b53f274788cc4a9cc40095283fd697dc1aab83df1b1b0764a73715fa226229d"
+    },
+    {
+      "path": "assets/simulation-t2.js",
+      "bytes": 14056,
+      "sha256": "d33a1a4aeae81acc7c9f6f1909ca8198a3c037077c9890122408966fe55cc78a"
+    },
+    {
+      "path": "assets/t2-motion.mjs",
+      "bytes": 11574,
+      "sha256": "26474903b68b1957a3307ec0b7789f292c9fb0f0f6f58380e0c7fbd2c3fd714d"
+    },
+    {
+      "path": "assets/t2-render.worker.mjs",
+      "bytes": 8029,
+      "sha256": "5edb684562088d06cecc5ba85b726d9c17270793472d793ec45dc0b6e8f354b0"
+    },
+    {
+      "path": "assets/test.js",
+      "bytes": 1741,
+      "sha256": "dcc714163fad0813c80800072e8cd387b5b6ca5cfc8ae99e63be380e25868249"
+    },
+    {
+      "path": "assets/tirage-son.js",
+      "bytes": 2900,
+      "sha256": "c8b60de37a9a72b5d158ad6c78517b23658c0de11053e198d59f90505a8821cb"
+    },
+    {
+      "path": "assets/vendor/SOURCES.md",
+      "bytes": 835,
+      "sha256": "bf3c7c72b303aa81422ae2d8f45e3df390064d3accc1c5b69b6a7d51fb6aa02c"
+    },
+    {
+      "path": "assets/vendor/mediabunny-1.66.1.min.mjs",
+      "bytes": 757803,
+      "sha256": "19062c195ea4d32bc4eefd3a7254ae0e8a901bc0607ac3a0174013e165980498"
+    },
+    {
+      "path": "assets/vendor/mediabunny-LICENSE.txt",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "path": "assets/web.css",
+      "bytes": 8800,
+      "sha256": "f475a23662b22c7fc643b93d77a363554752df6d17ec6c9aef3e206a19029817"
+    },
+    {
+      "path": "atelier.html",
+      "bytes": 6639,
+      "sha256": "0c4a509048fbecd362535996cc1764260bade34315b62d38efb107bfd23c40e9"
+    },
+    {
+      "path": "cas-demo.js",
+      "bytes": 3736,
+      "sha256": "4c40c63a35a457a91ea3f954be06ab02fd812965b36d082cb4049b1df28c5b4f"
+    },
+    {
+      "path": "ecrans.html",
+      "bytes": 2683,
+      "sha256": "33dda8b3a51edcb7102755da04f9acc4d1c33cd119506dced575eef9ee0dfa7a"
+    },
+    {
+      "path": "film.html",
+      "bytes": 1933,
+      "sha256": "6640f0164036e55fb6a8a8caeb3c844d4c5da48fa51a58c0397da6ed34433222"
+    },
+    {
+      "path": "final.html",
+      "bytes": 6979,
+      "sha256": "1d02fa169b9e29f7536c38c3638a455a4bc891558d27da2becbe4caf89f54862"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4639,
+      "sha256": "6eb3dca3348d88e5c2a38cf1db2a4f319ce01be9ba156e91bdff9e5901eeedad"
+    },
+    {
+      "path": "ingenierie/afrobeat.json",
+      "bytes": 4730,
+      "sha256": "f0c03b1ae2979420242b97ba3d3b6068ecaa1baac2043b66e6b87b26ff650302"
+    },
+    {
+      "path": "ingenierie/build_ecrans.py",
+      "bytes": 1443,
+      "sha256": "21a6c374fa27c379682220733e215feb47655022ad913ca1ec17b4c718b952ed"
+    },
+    {
+      "path": "ingenierie/build_prises.py",
+      "bytes": 2137,
+      "sha256": "bd6bfbb04a3ee05d686fc2b27de2bf34c29733fcead122df89698d89bc057877"
+    },
+    {
+      "path": "ingenierie/cas-test.json",
+      "bytes": 5690,
+      "sha256": "d75ebc35690b689996bc04944ff275a67b88d42e5fbf0946a659ea32c3a9c13b"
+    },
+    {
+      "path": "ingenierie/core.py",
+      "bytes": 6036,
+      "sha256": "6b83f3df2d9f998eb12f5a6364e09658716639de18dd75d99984ec2d540b1f88"
+    },
+    {
+      "path": "ingenierie/fixtures/fiche-t2-recette.json",
+      "bytes": 288,
+      "sha256": "f8092861ae07b5517d51cdd7fd096df08ac0d1eb9ddb05f695dc37f7c6dc19a9"
+    },
+    {
+      "path": "ingenierie/manifest-rushs.json",
+      "bytes": 2833,
+      "sha256": "2c026f43472354ab7b07fee73f4b86d77192c4ea36200fcdc0658efbc99e03a0"
+    },
+    {
+      "path": "ingenierie/mix_voix.py",
+      "bytes": 7647,
+      "sha256": "a603ae91ee3b26543afe798f14b32acdfb6b3ea312ea21adf93751124eaca57b"
+    },
+    {
+      "path": "ingenierie/mixage.py",
+      "bytes": 15031,
+      "sha256": "645506993449b9b8523d7bad29667ad10e310393bbf152f5cee411f7f172ca9b"
+    },
+    {
+      "path": "ingenierie/plan.json",
+      "bytes": 3668,
+      "sha256": "9142ee9ec90b4b9b351dce37e163df976005344a8f1517fd866c98718c4ba9f2"
+    },
+    {
+      "path": "ingenierie/postproduction.py",
+      "bytes": 9204,
+      "sha256": "6fef6bb013d5edef1c481c769feed19fc2a5842c500ae765d4703613897d91c9"
+    },
+    {
+      "path": "ingenierie/prises-web.js",
+      "bytes": 5043,
+      "sha256": "e7dd451ccc0560737687794c83d7c2972a4aa578ac2caabad28ccf37a02b58dc"
+    },
+    {
+      "path": "ingenierie/qa_film_final.py",
+      "bytes": 8718,
+      "sha256": "ff8d0289e0fbe823a904ace6a14bc1af3328494be65298e596387fbb217200ca"
+    },
+    {
+      "path": "ingenierie/recette-sonore.json",
+      "bytes": 4326,
+      "sha256": "89c334f383a057121652d7b0d6b728aafc638381a827cd0cb0e34fa5f4cb0aa1"
+    },
+    {
+      "path": "ingenierie/recette-video.json",
+      "bytes": 2923,
+      "sha256": "1ca65eca9ad9d2cfcc805bbfadda7572c4c080932b3156bdec195250f06206a1"
+    },
+    {
+      "path": "ingenierie/rendu.py",
+      "bytes": 16145,
+      "sha256": "736f34c1f5bcd16649944546dff24422dfb0a3ae515edcccb5018611b37cf896"
+    },
+    {
+      "path": "ingenierie/rotation.py",
+      "bytes": 2110,
+      "sha256": "2b9984073263b65805a45f43c8a22039fe37d6e1e90a654701dd11a79d40c165"
+    },
+    {
+      "path": "ingenierie/serve.py",
+      "bytes": 2042,
+      "sha256": "0f94b8ba9ca7a684c53361089a0f005448aa94eb99c80d59c926e78764f6aec2"
+    },
+    {
+      "path": "ingenierie/serve_atelier.py",
+      "bytes": 8554,
+      "sha256": "719d0450d27e8fa2b7cc2dc0871304543721d012085aac1caa22de6a60242dae"
+    },
+    {
+      "path": "ingenierie/simulation-t2.html",
+      "bytes": 7869,
+      "sha256": "5eb63d93503e797df2736d82c3d67632bcefca94b244f6605256456a1d157fe3"
+    },
+    {
+      "path": "ingenierie/voix_texte.py",
+      "bytes": 4461,
+      "sha256": "22aa69dab6ce8c13dcc54fc3b03a2d9f52c869771e00500c126786d7f177194c"
+    },
+    {
+      "path": "livrables/07-bandes-son-afrobeat.md",
+      "bytes": 2477,
+      "sha256": "4b481867d152ec0376da0399b9e9b1b7ad624cb99f6650c183e567b459bba6bf"
+    },
+    {
+      "path": "livrables/09-film-final-t2.md",
+      "bytes": 5204,
+      "sha256": "fdb1c9eb457a817ba37a5f3e578882cbf499eff16e1ecfc91c0d76730f8a6dc8"
+    },
+    {
+      "path": "livrables/10-questions-beaute.md",
+      "bytes": 1395,
+      "sha256": "498ee561a24d72ff8382b20843299443ce766061d977c60e6416e3a164f80449"
+    },
+    {
+      "path": "livrables/12-ecrans/01.webp",
+      "bytes": 24380,
+      "sha256": "a8f43348d8706760081be55d783308bf0d16aa6c82e08cf95b55f10fff3c7c2e"
+    },
+    {
+      "path": "livrables/12-ecrans/02.webp",
+      "bytes": 31596,
+      "sha256": "66c832415b401be05e9e7268f5755abd6bf022c24afde6ccd328b7edf9bc5fa4"
+    },
+    {
+      "path": "livrables/12-ecrans/03.webp",
+      "bytes": 23808,
+      "sha256": "7d13b5bfb053d7b5d63a229126f87a787c168848bc85c34e11531065cea72e1b"
+    },
+    {
+      "path": "livrables/12-ecrans/04.webp",
+      "bytes": 18978,
+      "sha256": "82347abb8cd8c8926f4ef346d2f46e330f87819af1cadb65a7c7c43a8912a693"
+    },
+    {
+      "path": "livrables/12-ecrans/05.webp",
+      "bytes": 24426,
+      "sha256": "09f15b3a5a9f47307294b3f6dc13e036a1edf5e1777a1d0c2a187b2b7e86b108"
+    },
+    {
+      "path": "livrables/12-ecrans/06.webp",
+      "bytes": 28022,
+      "sha256": "e4b703b35a5477dcbcedb0f66a2fb10050d46c26279e3635003cbc9727f0175c"
+    },
+    {
+      "path": "livrables/12-ecrans/07.webp",
+      "bytes": 21336,
+      "sha256": "5c91172ce749cec71b718edcfdc2f9b12b980ec985e18423e65260653c279bc5"
+    },
+    {
+      "path": "livrables/12-ecrans/08.webp",
+      "bytes": 22702,
+      "sha256": "203c1d4a77446360afaf13fe07a3ffd8e4389214402f29a993efe970601fea1f"
+    },
+    {
+      "path": "livrables/12-ecrans/09.webp",
+      "bytes": 18546,
+      "sha256": "2aac46b1ed9088a1a465136d5dca849edce55da56cf5285fe0e88ecc1f8f7d17"
+    },
+    {
+      "path": "livrables/12-ecrans/10.webp",
+      "bytes": 23446,
+      "sha256": "24c0831602d30f23584eaba03f6d47c26be3910962f67ef5da469891f0411c2e"
+    },
+    {
+      "path": "livrables/12-ecrans/11.webp",
+      "bytes": 29734,
+      "sha256": "7adf5811c0cb37b16cfd2026718149a4c022075c67efb952cdc5e786231be258"
+    },
+    {
+      "path": "livrables/12-ecrans/12.webp",
+      "bytes": 22782,
+      "sha256": "fad4c8da7eb4d9e992a25e27f491acca973e2df9dfcd3f69b33cebc447016de6"
+    },
+    {
+      "path": "livrables/t2-final/00-avant.webp",
+      "bytes": 19332,
+      "sha256": "cfcf8c1b8806228ee4aff43883f5b974752a485f823d8277c32abe57f9f09173"
+    },
+    {
+      "path": "livrables/t2-final/01-revelation.webp",
+      "bytes": 26630,
+      "sha256": "e4ebff649dc55da0e3201343c358b14703562d171fc01aefd8f8218762ad5d31"
+    },
+    {
+      "path": "livrables/t2-final/02-accroche.webp",
+      "bytes": 28624,
+      "sha256": "9a644de8e97d40fda87ebe73bb7205952d7ae209c3df0004cef6dd39687fc651"
+    },
+    {
+      "path": "livrables/t2-final/03-offre.webp",
+      "bytes": 24186,
+      "sha256": "c8cd8f1772da2c7aac4e879955b58f5a87d637fb66a0b80d777288f5ab339d67"
+    },
+    {
+      "path": "livrables/t2-final/04-resultat.webp",
+      "bytes": 26414,
+      "sha256": "58f73f2f4a5ae214a44a4b2db455b1de489072c09bc6fae4dca0da64843b6727"
+    },
+    {
+      "path": "livrables/t2-final/05-carton.webp",
+      "bytes": 31534,
+      "sha256": "40cf8391349a496a74bb3495d14013287130496f962f5a9d56730cdfff523345"
+    },
+    {
+      "path": "livrables/t2-final/questions-accroche.webp",
+      "bytes": 23836,
+      "sha256": "11f3b367879982075fd7c4b50251b7ef7cd6de6a8fe95756b2d192a7d7e3c63b"
+    },
+    {
+      "path": "livrables/t2-final/questions-carton.webp",
+      "bytes": 25210,
+      "sha256": "76896222dbb0e2fe9fa29658ceaf826adc5d33003e45126b6cb92b261b165280"
+    },
+    {
+      "path": "livrables/t2-final/questions-detail.webp",
+      "bytes": 16100,
+      "sha256": "185f86492bae07b5224b45d5390e3f61886973749494b877f194ee7c824e62e0"
+    },
+    {
+      "path": "livrables/t2-final/questions-geste.webp",
+      "bytes": 22412,
+      "sha256": "dcac0425cadaaccd025c79d35fadc323856fd1588433dfdc8bfce535257fc5c3"
+    },
+    {
+      "path": "livrables/t2-final/questions-offre.webp",
+      "bytes": 20826,
+      "sha256": "4620dfc187649fc78aec4a9b93dec3c1b87e771b431c61fcd1bf8e5114436359"
+    },
+    {
+      "path": "livrables/t2-final/questions-resultat.webp",
+      "bytes": 21972,
+      "sha256": "ca8450d762652fa8cb3eacde230fadb09ac04ca4925d80bb13bcf8610e395873"
+    },
+    {
+      "path": "livrables/t2-final/recette-film.json",
+      "bytes": 7010,
+      "sha256": "aabc44d85bec6b02e3f24f3e5b7f9860310d798f7560a2c8c93dd45ca515253a"
+    },
+    {
+      "path": "media/04-vitrine-video-signature-muette.mp4",
+      "bytes": 9060752,
+      "sha256": "64cde485d17af9e0e645b0c19526bb738e329bec0549ccfb324c43d3d0a8b76d"
+    },
+    {
+      "path": "media/S1.mp4",
+      "bytes": 2733878,
+      "sha256": "4e3cb23b82836ffc3cda23bf4e0b9c052938157b623078c24fa976d782140ee6"
+    },
+    {
+      "path": "media/S2.mp4",
+      "bytes": 3380210,
+      "sha256": "c6c53da93ddfa3940e546e0119a9cb494238702d6d2bbf81d28e28c5aa5556fc"
+    },
+    {
+      "path": "media/S3.mp4",
+      "bytes": 3365583,
+      "sha256": "45383ab9f745701b43af3a69d5f2ebb5ce2b533d09d393c193c6e2ca1e9aceeb"
+    },
+    {
+      "path": "media/S4.mp4",
+      "bytes": 4031720,
+      "sha256": "9a919a7fe081572e47cedfa6a98a95ff776634808b55debdf4633ca115d6f25e"
+    },
+    {
+      "path": "media/afrobeat/fma-265362.mp4",
+      "bytes": 9696399,
+      "sha256": "31346ad2b8710f74866e009217f46bb866f53b33ad92655db5307963ebe20044"
+    },
+    {
+      "path": "media/afrobeat/fma-279236.mp4",
+      "bytes": 9715595,
+      "sha256": "38faa76f266db570872e01b167d7474dd9d1e74a1c72a04c917fe73985f5122b"
+    },
+    {
+      "path": "media/afrobeat/fma-279237.mp4",
+      "bytes": 9582549,
+      "sha256": "a67453bb18599905c4414bc11db239dce3902bb78d3a254d01a49f85cc0e4518"
+    },
+    {
+      "path": "media/afrobeat/fma-279239.mp4",
+      "bytes": 9570550,
+      "sha256": "8c746e07355941bd99094af90b2f617c7c43852bfa8a5de705ea5d19ed843586"
+    },
+    {
+      "path": "media/t1-coiffure-progression-validee.mp4",
+      "bytes": 11768813,
+      "sha256": "73d094f5619f65eaecc3806b409bed8280ac75925538360e7b55f5c7f3f25b2f"
+    },
+    {
+      "path": "media/t1-coiffure-questions-corrigees.mp4",
+      "bytes": 14610629,
+      "sha256": "03f342a8cb04f11f20179cbfd3e58c71966ed701c81e481deeacd1e12af74003"
+    },
+    {
+      "path": "media/t2-signature-coiffure-narree.mp4",
+      "bytes": 14599394,
+      "sha256": "73f2d47496a26c6016e241925d749e75d55cab14835157a24a641cf430bc4725"
+    },
+    {
+      "path": "media/t2-signature-voix.vtt",
+      "bytes": 476,
+      "sha256": "a16aafc746631239af8b5b2201f1a2d712595eb63fab0b9c6e00d95636811a55"
+    },
+    {
+      "path": "requirements-atelier.txt",
+      "bytes": 116,
+      "sha256": "cc797f458546ab3c20810c4f03fa8fea2e2a499f477d21c650aeb79b3d7d4bf1"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 219,
+      "sha256": "c344e5d3ebaa06f1455046c48ecd78f2569baa1fd4b9b7a6cf284d6fa6fe4339"
+    },
+    {
+      "path": "reservation.html",
+      "bytes": 1092,
+      "sha256": "cf71613232dcc47e883ecb48bedba37dc86054041dcf105944e58f6f8bd7fb41"
+    },
+    {
+      "path": "simulation.html",
+      "bytes": 7891,
+      "sha256": "f603c39c7fd2c76abdb1def351377e4de19a838782065141e666d602c9702f37"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+import {Input,BlobSource,MP4,QTFF,WEBM} from './vendor/mediabunny-1.66.1.min.mjs';
+export async function verifierPrise(file,min,max){
+ if(!(file instanceof Blob)||!file.size||file.size>48*1024*1024)throw Error('Prise absente ou trop lourde : 48 Mio maximum.');let input;
+ try{input=new Input({source:new BlobSource(file),formats:[MP4,QTFF,WEBM]});let v=await input.getPrimaryVideoTrack();if(!v||!await v.canDecode())throw Error('Vidéo illisible.');let a=await v.getFirstTimestamp(),b=await v.computeDuration(),len=b-a;if(!Number.isFinite(len)||len<min-.00001)throw Error(`La prise est trop courte : au moins ${min} secondes.`);if(len>max+.00001)throw Error(`La prise dépasse ${max.toFixed(1).replace('.',',')} secondes disponibles. Refais ou remplace-la sans couper une phrase.`);return len;}finally{input?.dispose()}}
