@@ -9,7 +9,7 @@ for doc,schema in [('contrat.json','contrat.schema.json'),('formulaire/questions
  s=read(schema);Draft202012Validator.check_schema(s);Draft202012Validator(s).validate(read(doc))
 c=read('contrat.json');assert c==read('config.json')['contrat'];g=read('capture/guide.json');q=read('formulaire/questions.json');d=read('ingenierie/contrat-t4.json');h=read('handoff-t4.json')
 assert d['champs']==q['questions'];assert d['capture']['scenes']==g['scenes'] and d['capture']['ecrans']==g['screens'];assert c['reprise_locale']==h['recovery']
-assert len(q['questions'])==8 and len(g['scenes'])==4 and len(g['screens'])==12
+assert len(q['questions'])==4 and len(g['scenes'])==4 and len(g['screens'])==12
 for a,b in zip(g['screens'],h['implementation_handoff']['screens']):assert (b['screen_id'],b['scene_id'],b['state'])==('T4_CAPTURE_'+a['id'],a['scene'],a['etat'])
 for field in q['questions']:assert c['fiche'][field['id']]['requis']==field['obligatoire']
 assert 'questions.json' in (p/'app.js').read_text() and 'guide.json' in (p/'capture.js').read_text()

@@ -46,22 +46,19 @@ La musique A/B/C/D choisit aussi les repères éditoriaux de la variante : les e
 
 Les blocs commencent à 10 % de la prise, sont révélés par masque de gauche à droite en 12 images, avec 5 images entre réponses. En S1–S3, ils se terminent à 95 % avec un fondu de sortie sur 6 images ; en S4, les informations restent visibles jusqu’à la dernière image. La validation impose que toutes les réponses puissent apparaître même pour une scène de 60 images. S3 ne déclare aucune réponse. Manrope est utilisée pour le texte commercial et les sous-titres éventuels, fournis et horodatés par le client ; il n’y a pas de transcription automatique.
 
-## T4 — 8 champs, scènes à durée variable
+## T4 — 4 questions, scènes à durée variable
 
-`formulaire/questions.json`, `capture/guide.json`, `plan-montage.json` (schéma `/2`) et `render.worker.mjs`. Les repères ci-dessous sont ceux d’une timeline de référence de 900 images ; ils sont adaptés à la durée de chaque prise. Les sources restent à 1×.
+`formulaire/questions.json` fournit les quatre questions à la fiche ; les réponses sont envoyées au moteur via le plan existant. Les repères restent ceux de la timeline de référence de 900 images, adaptés à la durée réelle des prises.
 
-| Champ | Guide | Film : fenêtre de référence |
+| Champ | Obligatoire | Destination dans le film |
 |---|---|---|
-| `nom` obligatoire | — | signature S4 à partir de 755 |
-| `service` obligatoire | S1 et S4 | S1 30–130, S2 336–413 |
-| `geste` facultatif = public visé | S2 | S2 200–320 |
-| `detail` facultatif | S3 | S3 538–596 |
-| `lieu` facultatif | — | signature S4 |
-| `telephone` facultatif | — | signature S4 après autorisation |
-| `prix` facultatif | — | signature S4 après confirmation, devise et type |
-| `action` facultative | — | action S4 après confirmation |
+| `nom` | Oui | Signature S4 à partir de 755 |
+| `lieu` | Oui | Signature S4 |
+| `telephone` | Oui | Signature S4 après autorisation d'affichage |
+| `prix` | Non | Signature S4 comme prix de départ après confirmation |
 
-Fondus réglés dans chaque bloc `plan.textes`. `plan.effets` décrit les fenêtres des volets, bandes, lumières, zooms, voile, diagonale, diptyque et assombrissement ainsi que les principales intensités. Le code conserve les algorithmes et certaines géométries des effets. Cormorant Garamond et DM Sans sont chargées ; DM Sans sert aussi aux sous-titres manuels distincts. Les paramètres ont des limites validées par le worker et le schéma local ; la protection des fins sonores ne comprend pas les paroles.
+Les anciennes questions `service`, `geste`, `detail` et `action` ne sont plus posées. Leurs champs techniques sont laissés vides : leurs anciens textes ne sont donc pas affichés, sans invention de réponse. Les scènes, effets, fenêtres du plan, musiques et mécanismes de rendu sont conservés. Pour un prix, l'utilisateur peut préciser lui-même la monnaie dans sa réponse ; aucune monnaie n'est présumée.
+
 
 ## Musique et limites communes
 

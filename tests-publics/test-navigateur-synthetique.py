@@ -43,10 +43,10 @@ with sync_playwright() as pw:
   if n==3:
    v={'nom':'Studio exemple','service':'soin exemple','outil':'outil exemple','lieu':'Ville fictive','prix':'5000 FCFA'}; D=short
   else:
-   v={'nom':'Studio exemple','service':'soin exemple','geste':'clients','detail':'Résultat exemple','lieu':'Ville fictive','prix':'5000','devise':'FCFA'}; D=short
+   v={'nom':'Studio exemple','lieu':'Ville fictive','telephone':'0000000000','prix':'5000 FCFA'}; D=short
   for k,val in v.items():p.locator('[name='+k+']').fill(val)
   if n==4:
-   p.select_option('[name=action]','rendez_vous');p.select_option('[name=type_prix]','exact');p.check('#prixOk');p.check('#actionOk')
+   p.check('#prixOk');p.check('#telephoneOk')
   p.click('#continuer');p.locator('#captureStart').click();f=p.frame_locator('#captureFrame');f.locator('html[data-ready=yes]').wait_for(timeout=30000)
   for i in range(1,5):
    f.locator(f'#app[data-state=A][data-prise=S{i}]').wait_for(timeout=30000);text=f.locator('#caseContext').inner_text();print('T',n,'S',i,'A',text,flush=True)

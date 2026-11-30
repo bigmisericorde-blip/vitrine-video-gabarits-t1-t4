@@ -32,17 +32,12 @@
 <form id="fiche" class="section form-flow" autocomplete="off">
 <p class="kicker">LE PRODUIT OU LE SERVICE</p><h2>Parle-nous de ton activité</h2>
 <label>Comment s’appelle ton activité ? <small>Obligatoire</small><input name="nom" required maxlength="46" autocomplete="off"></label>
-<label>Quel produit ou service veux-tu présenter ? <small>Obligatoire</small><input name="service" required maxlength="60"></label>
-<label>Pour qui est ce produit ou ce service ? <small>Facultatif · cette réponse aide à préparer tes prises et apparaît dans le film</small><input name="geste" maxlength="72"></label>
-<label>Qu’est-ce qui est bien avec ce produit ou ce service ? <small>Facultatif</small><input name="detail" maxlength="72"></label>
-<label>Dans quelle ville travailles-tu ? <small>Facultatif</small><input name="lieu" maxlength="42"></label>
-<label>Quel est ton numéro WhatsApp ou téléphone ? <small>Facultatif</small><input name="telephone" maxlength="30"></label>
+<label>Dans quelle ville travailles-tu ? <small>Obligatoire</small><input name="lieu" required maxlength="42"></label>
+<label>Quel est ton numéro WhatsApp ou téléphone ? <small>Obligatoire</small><input name="telephone" required maxlength="30"></label>
 <label><input type="checkbox" id="telephoneOk"> J’autorise l’affichage de ce numéro.</label>
-<label>Combien coûte ce produit ou ce service ? <small>Facultatif</small><input name="prix" inputmode="decimal" maxlength="12"></label>
-<div class="optional"><label>Monnaie <small>Si tu indiques un prix</small><input name="devise" maxlength="12" placeholder="FCFA"></label><label>Ce prix est-il exact ou est-ce un prix de départ ?<select name="type_prix"><option value="">Choisir si prix renseigné</option><option value="exact">Prix exact</option><option value="depart">À partir de</option></select></label><label><input type="checkbox" id="prixOk"> Je confirme ce prix et cette monnaie.</label></div>
-<label>Que veux-tu que tes clients fassent après la vidéo ? <small>Facultatif</small><select name="action"></select></label>
-<div id="cibleLabel" hidden><label><input type="checkbox" id="actionOk"> Je confirme que cette action est possible.</label></div>
-<input type="hidden" name="cible" value=""><input type="checkbox" id="cibleOk" hidden>
+<label>À partir de combien coûtent vos services ? <small>Facultatif</small><input name="prix" maxlength="20" placeholder="Nos services commencent à partir de..."></label>
+<label><input type="checkbox" id="prixOk"> Je confirme ce prix de départ et sa monnaie si je les indique.</label>
+<input type="hidden" name="service" value=""><input type="hidden" name="geste" value=""><input type="hidden" name="detail" value=""><input type="hidden" name="cible" value=""><input type="hidden" id="actionOk"><input type="checkbox" id="cibleOk" hidden><span id="cibleLabel" hidden></span><select name="action" hidden></select>
 <label><input type="checkbox" id="sauvegardeLocale"> Sauvegarder ma fiche et les prises gardées sur cet appareil pour les reprendre plus tard.</label><p class="note">Facultatif. Ne sauvegarde ni voix séparée, ni sous-titres, ni choix son. Les données restent dans ce navigateur : elles peuvent être supprimées par le navigateur ou par toi avec « Effacer le travail sauvegardé ».</p>
 <button type="submit" class="primary" id="continuer" disabled>Passer aux prises <span aria-hidden="true">→</span></button>
 <button id="example" type="button" class="secondary" disabled>Essayer avec des mires</button><button id="real" type="button" class="plain" hidden>Utiliser mes propres prises</button><p id="demoNotice" class="note" hidden>Simulation : seules des mires seront montées, pas tes prises. Pour créer ton film, clique sur « Utiliser mes propres prises ».</p>

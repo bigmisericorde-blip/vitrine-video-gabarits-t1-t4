@@ -29,12 +29,8 @@ Confirmer le numéro et l'autorisation d'affichage si renseigné. « Veux-tu par
 
 ## T4
 1. Comment s’appelle ton activité ? (obligatoire)
-2. Quel produit ou service veux-tu présenter ? (obligatoire)
-3. Pour qui est ce produit ou ce service ? (facultatif)
-4. Qu’est-ce qui est bien avec ce produit ou ce service ? (facultatif)
-5. Dans quelle ville travailles-tu ? (facultatif)
-6. Quel est ton numéro WhatsApp ou téléphone ? (facultatif)
-7. Combien coûte ce produit ou ce service ? (facultatif)
-8. Que veux-tu que tes clients fassent après la vidéo ? (facultatif)
+2. Dans quelle ville travailles-tu ? (obligatoire)
+3. Quel est ton numéro WhatsApp ou téléphone ? (obligatoire)
+4. À partir de combien coûtent vos services ? (facultatif ; champ : « Nos services commencent à partir de... »)
 
-Si un prix est renseigné : monnaie, « Ce prix est-il exact ou est-ce un prix de départ ? » et confirmation du prix et de la monnaie. Autorisation d'affichage du numéro si renseigné ; confirmation de l'action selon le choix.
+Le numéro nécessite une autorisation d’affichage. Le prix de départ, s’il est renseigné, nécessite une confirmation ; la monnaie peut être précisée dans la réponse.

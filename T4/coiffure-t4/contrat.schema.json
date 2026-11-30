@@ -176,7 +176,7 @@
         "service": {
           "properties": {
             "requis": {
-              "const": true
+              "const": false
             }
           },
           "required": [
@@ -187,6 +187,26 @@
           "properties": {
             "requis": {
               "const": false
+            }
+          },
+          "required": [
+            "requis"
+          ]
+        },
+        "lieu": {
+          "properties": {
+            "requis": {
+              "const": true
+            }
+          },
+          "required": [
+            "requis"
+          ]
+        },
+        "telephone": {
+          "properties": {
+            "requis": {
+              "const": true
             }
           },
           "required": [

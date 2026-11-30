@@ -12,37 +12,9 @@
       ]
     },
     {
-      "id": "service",
-      "libelle": "Quel produit ou service veux-tu présenter ?",
-      "obligatoire": true,
-      "destinations": [
-        "guide_S1",
-        "guide_S4",
-        "film"
-      ]
-    },
-    {
-      "id": "geste",
-      "libelle": "Pour qui est ce produit ou ce service ?",
-      "obligatoire": false,
-      "destinations": [
-        "guide_S2",
-        "film"
-      ]
-    },
-    {
-      "id": "detail",
-      "libelle": "Qu’est-ce qui est bien avec ce produit ou ce service ?",
-      "obligatoire": false,
-      "destinations": [
-        "guide_S3",
-        "film"
-      ]
-    },
-    {
       "id": "lieu",
       "libelle": "Dans quelle ville travailles-tu ?",
-      "obligatoire": false,
+      "obligatoire": true,
       "destinations": [
         "signature"
       ]
@@ -50,26 +22,19 @@
     {
       "id": "telephone",
       "libelle": "Quel est ton numéro WhatsApp ou téléphone ?",
-      "obligatoire": false,
+      "obligatoire": true,
       "destinations": [
         "signature_apres_accord"
       ]
     },
     {
       "id": "prix",
-      "libelle": "Combien coûte ce produit ou ce service ?",
+      "libelle": "À partir de combien coûtent vos services ?",
       "obligatoire": false,
       "destinations": [
         "signature_apres_confirmation"
-      ]
-    },
-    {
-      "id": "action",
-      "libelle": "Que veux-tu que tes clients fassent après la vidéo ?",
-      "obligatoire": false,
-      "destinations": [
-        "film_apres_confirmation"
-      ]
+      ],
+      "placeholder": "Nos services commencent à partir de..."
     }
   ]
 }

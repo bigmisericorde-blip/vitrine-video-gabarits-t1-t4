@@ -2,7 +2,7 @@
   "schema": 2,
   "template_id": "BEAUTE-T4",
   "version": "0.2.0-web",
-  "revision": "t4-beaute-continuite-audio-v1",
+  "revision": "t4-beaute-questions-4-v1",
   "portee": "T4 beauté : contrat propre, distinct du contrat T1 restaurant.",
   "audio_profile": "beaute-projection-instrumental",
   "media": {
@@ -52,7 +52,7 @@
   "fiche": {
     "service": {
       "max": 60,
-      "requis": true
+      "requis": false
     },
     "geste": {
       "max": 72,
@@ -86,7 +86,7 @@
     },
     "lieu": {
       "max": 42,
-      "requis": false
+      "requis": true
     },
     "prix": {
       "max": 34,
@@ -94,7 +94,7 @@
     },
     "telephone": {
       "max": 30,
-      "requis": false
+      "requis": true
     }
   },
   "audio_modes": [

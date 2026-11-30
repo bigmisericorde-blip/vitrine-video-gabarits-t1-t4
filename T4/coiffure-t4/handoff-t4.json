@@ -113,31 +113,22 @@
     "merchant_bindings": {
       "required": [
         "nom",
-        "service"
+        "lieu",
+        "telephone"
       ],
       "optional": [
-        "geste",
-        "detail",
-        "lieu",
-        "telephone",
-        "prix",
-        "action"
+        "prix"
       ],
       "guidance_only": [],
       "consent_fields": [
         "telephone",
-        "prix",
-        "action"
+        "prix"
       ],
       "shown_in_video": [
         "nom",
-        "service",
-        "geste",
-        "detail",
         "lieu",
         "telephone",
-        "prix",
-        "action"
+        "prix"
       ]
     },
     "renderer_handoff": {
